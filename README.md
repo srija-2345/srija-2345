@@ -17,9 +17,8 @@ I'm Srija, an aspiring AI/ML Engineer passionate about technology, open source, 
 * Git & GitHub
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srija-2345\&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srija-2345\&show_icons=true\&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srija-2345\&layout=compact)
 
 ## 📈 Contribution Graph
 
