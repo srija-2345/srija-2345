@@ -42,8 +42,6 @@ I'm Srija, an aspiring AI/ML Engineer passionate about technology, open source, 
 * LinkedIn: https://www.linkedin.com/in/srija-chilakubathula-08a200330/
 * Email: srijachilakubathula1@gmail.com
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=36BCF7\&lines=AI%2FML+Enthusiast;Open+Source+Contributor;Java+Developer)
-
 ## 🌟 Goals
 
 To build impactful AI/ML solutions and contribute meaningfully to open source.
