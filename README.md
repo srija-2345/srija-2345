@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**srija-2345/srija-2345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Srija, an aspiring AI/ML Engineer passionate about technology, open source, and continuous learning.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Student & Open Source Contributor
+* 🌱 Currently exploring Artificial Intelligence & Machine Learning
+* 💻 Interested in Web Development and Problem Solving
+* 🚀 Contributor at GSSoC 2026
+
+## 🛠️ Tech Stack
+
+* Java
+* Python
+* HTML, CSS, JavaScript
+* Git & GitHub
+
+## 📫 Connect With Me
+
+* LinkedIn: (your-linkedin-link)
+
+## 🌟 Goals
+
+To build impactful AI/ML solutions and contribute meaningfully to open source.
