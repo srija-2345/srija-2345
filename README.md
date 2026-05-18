@@ -18,7 +18,8 @@ I'm Srija, an aspiring AI/ML Engineer passionate about technology, open source, 
 
 ## 📫 Connect With Me
 
-* LinkedIn: (your-linkedin-link)
+* LinkedIn: https://www.linkedin.com/in/srija-chilakubathula-08a200330/
+* Email: srijachilakubathula1@gmail.com
 
 ## 🌟 Goals
 
