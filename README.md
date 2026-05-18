@@ -28,11 +28,21 @@ I'm Srija, an aspiring AI/ML Engineer passionate about technology, open source, 
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?color=36BCF7\&lines=AI%2FML+Enthusiast;Open+Source+Contributor;Java+Developer)
 
+## 💻 Coding Profiles
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/srija_chilakubathula1/)
+
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)](https://www.hackerrank.com/profile/srijachilakubat1)
+
+
 
 ## 📫 Connect With Me
 
 * LinkedIn: https://www.linkedin.com/in/srija-chilakubathula-08a200330/
 * Email: srijachilakubathula1@gmail.com
+
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=36BCF7\&lines=AI%2FML+Enthusiast;Open+Source+Contributor;Java+Developer)
 
 ## 🌟 Goals
 
